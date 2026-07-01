@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container" id="welcome">
+
+        <div class="card">
+
+            <h1>📝 JavaScript Quiz</h1>
+
+            <p>
+                Test your JavaScript knowledge by answering
+                10 multiple choice questions.
+            </p>
+
+            <div class="details">
+
+                <div class="box">
+                    <h2>10</h2>
+                    <p>Questions</p>
+                </div>
+
+                <div class="box">
+                    <h2>MCQ</h2>
+                    <p>Type</p>
+                </div>
+
+                <div class="box">
+                    <h2>10 Min</h2>
+                    <p>Duration</p>
+                </div>
+
+            </div>
+
+            <button id="startBtn">
+                Start Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="container hide" id="quiz">
+
+        <h3 id="progress">
+            Question 1 of 10
+        </h3>
+
+        <div class="progress">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="question">
+                Question
+            </h2>
+
+            <div id="options">
+
+            </div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="prevBtn">
+                Previous
+            </button>
+
+            <button id="nextBtn">
+                Next
+            </button>
+
+            <button id="submitBtn" class="hide">
+                Submit Quiz
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="container hide" id="result">
+
+        <div class="card">
+
+            <h1>Quiz Completed</h1>
+
+            <div class="circle">
+
+                <h2 id="score">
+                    0%
+                </h2>
+
+            </div>
+
+            <div class="summary">
+
+                <div>
+
+                    <h2 id="correct">0</h2>
+
+                    <p>Correct</p>
+
+                </div>
+
+                <div>
+
+                    <h2 id="wrong">0</h2>
+
+                    <p>Wrong</p>
+
+                </div>
+
+                <div>
+
+                    <h2>10</h2>
+
+                    <p>Total</p>
+
+                </div>
+
+            </div>
+
+            <h2 id="message"></h2>
+
+            <button id="restartBtn">
+
+                Restart Quiz
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="quizz.js"></script>
+</body>
+</html>
